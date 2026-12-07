@@ -22,6 +22,8 @@ brew "aom"
 brew "autopep8"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# Incredibly fast JavaScript runtime, bundler, test runner, and package manager
+brew "bun"
 # Console Bonsai is a bonsai tree generator, written in C using ncurses
 brew "cbonsai"
 # Cross-platform make
@@ -142,8 +144,6 @@ brew "tailwindcss"
 brew "tailwindcss-language-server"
 # Implementation of the Language Server Protocol for LaTeX
 brew "texlab"
-# Programmatically correct mistyped console commands
-brew "thefuck"
 # Official tldr client written in Rust
 brew "tlrc"
 # Display directories as trees (with optional color/HTML output)
@@ -186,6 +186,7 @@ cask "dbeaver-community"
 cask "discord"
 # Web browser
 cask "firefox"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -245,15 +246,12 @@ mas "Compressor", id: 424390742
 mas "CustomSymbols", id: 1566662030
 mas "Developer", id: 640199958
 mas "Final Cut Pro", id: 424389933
-mas "GarageBand", id: 682658836
 mas "Hush", id: 1544743900
-mas "iMovie", id: 408981434
 mas "Keynote", id: 361285480
 mas "Logic Pro", id: 634148309
 mas "Motion", id: 434290957
 mas "Numbers", id: 361304891
 mas "Pages", id: 361309726
-mas "WhatsApp", id: 310633997
 mas "Xcode", id: 497799835
 go "github.com/google/addlicense"
 go "github.com/air-verse/air"
@@ -264,7 +262,9 @@ go "github.com/princjef/gomarkdoc/cmd/gomarkdoc"
 go "golang.org/x/tools/gopls"
 go "golang.org/x/vuln/cmd/govulncheck"
 cargo "cargo-deny"
+cargo "cargo-zigbuild"
 cargo "htmx-lsp"
 cargo "marcasite-mcp"
+cargo "wasm-bindgen-cli"
 npm "corepack"
 npm "yarn"

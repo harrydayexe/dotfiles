@@ -178,9 +178,6 @@ if [ -z "$DISABLE_ZOXIDE" ]; then
     eval "$(zoxide init --cmd cd zsh)"
 fi
 
-# The Fuck
-eval "$(thefuck --alias)"
-
 export SSH_ASKPASS=~/bin/ssh-askpass.sh
 export SSH_ASKPASS_REQUIRE=force
 export DISPLAY=":0"
