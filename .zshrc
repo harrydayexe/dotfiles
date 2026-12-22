@@ -162,6 +162,7 @@ alias jc='just --choose'
 
 # Misc Aliases
 alias bsi='cbonsai -S'
+alias cbsi='caffeinate -i cbonsai -S'
 alias statusbarfix='xcrun simctl status_bar booted override --time 9:41 --cellularMode active --cellularBars 4 --batteryState charging --operatorName ""'
 alias exportenv='export $(grep -v '^#' .env | xargs)'
 
